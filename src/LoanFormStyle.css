@@ -1,0 +1,60 @@
+.flex {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.input {
+  margin-bottom: 12px;
+  width: 55%;
+}
+
+#loanForm {
+  background-color: rgb(51, 0, 170);
+  color: rgb(255, 255, 255);
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0px 10px 10px rgba(0, 0, 0, 0.4);
+  width: 50%;
+}
+
+#activeBtn {
+  width: 40%;
+  margin-top: 25px;
+  background-color: rgb(205, 4, 255);
+  border: none;
+  font-size: medium;
+  border-radius: 5px;
+  color: white;
+}
+
+#disabledBtn {
+  width: 40%;
+  margin-top: 25px;
+  background-color: gray;
+  border: none;
+  font-size: medium;
+  border-radius: 5px;
+  color: white;
+}
+
+hr {
+  width: 80%;
+}
+
+#modal {
+  position: absolute;
+  background-color: rgba(0, 0, 0, 0.623);
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#modalContent {
+  background-color: white;
+  color: rgb(36, 163, 36);
+  width: 70%;
+}
