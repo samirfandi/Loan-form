@@ -15,7 +15,7 @@ Before starting, make sure you have installed:
 ## Clone the repository :
 
 ```bash
-git clone https://github.com/your-project.git
+git clone https://github.com/samirfandi/Loan-form.git
 ```
 
 ## Go to the project folder :
